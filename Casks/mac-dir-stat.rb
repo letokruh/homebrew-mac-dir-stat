@@ -1,6 +1,6 @@
 cask "mac-dir-stat" do
-  version "0.6.0"
-  sha256 "618c6c3ae8b2ec14b2ddd4f6d75d9da47cbb00307a80e2e0625772654f416882"
+  version "0.7.0"
+  sha256 "5e876dea80c3062afc51268dc6a3d03ee672ca4f2dec181ef8d953bc5d58e09f"
 
   url "https://github.com/Chartres/mac-dir-stat/releases/download/v#{version}/MacDirStat-#{version}.dmg"
   name "MacDirStat"
